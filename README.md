@@ -90,6 +90,30 @@ I specialize in **frontier AI evaluation, deterministic grading harnesses, and a
 
 ---
 
+## 🌟 Featured Open-Source Project
+
+<table>
+  <tr>
+    <td>
+      <h3>🔍 <a href="https://github.com/vishal723694/TruthLens-AI-Powered-Fake-News-Detection-System">TruthLens-AI-Powered-Fake-News-Detection-System</a></h3>
+      <p><b>Offline-Capable Claim Verification, Source Credibility &amp; Explainable Fake-News Analysis Platform</b></p>
+      <ul>
+        <li><b>Core Stack:</b> Python 3.10+, FastAPI, SQLAlchemy 2.0 &amp; Alembic, scikit-learn (TF-IDF + Logistic Regression with coefficient-based explainability).</li>
+        <li><b>Architecture:</b> Modular claim extraction, normalization, evidence matching, verdict engine, domain credibility scoring, JWT auth, and audit history.</li>
+        <li><b>License &amp; Runtime:</b> MIT licensed, CPU-only, runs offline with SQLite (zero GPU or Docker required for core API &amp; test suite).</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white&cacheSeconds=86400" />
+        <img src="https://img.shields.io/badge/FastAPI-API-009688?style=flat-square&logo=fastapi&logoColor=white&cacheSeconds=86400" />
+        <img src="https://img.shields.io/badge/SQLAlchemy-Alembic-D71F00?style=flat-square&cacheSeconds=86400" />
+        <img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square&cacheSeconds=86400" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🏆 Flagship Evaluation Suites & Benchmarks
 
 <table>
@@ -108,7 +132,7 @@ I specialize in **frontier AI evaluation, deterministic grading harnesses, and a
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">🛠️ <a href="https://github.com/vishal723694/swe-bench-task-forge">swe-bench-task-forge</a></h3>
+      <h3 align="center">🛠️ <code>swe-bench-task-forge</code></h3>
       <p align="center"><b>SWE-bench Task Authoring & Verification Pipeline</b></p>
       <ul>
         <li><b>3-Stage Protocol:</b> Automated Fail-to-Pass (F2P) & Pass-to-Pass (P2P) test isolation verification.</li>
@@ -118,12 +142,13 @@ I specialize in **frontier AI evaluation, deterministic grading harnesses, and a
       <p align="center">
         <img src="https://img.shields.io/badge/Format-Official_SWE--bench-orange?cacheSeconds=86400" />
         <img src="https://img.shields.io/badge/F2P%2FP2P-Enforced-success?cacheSeconds=86400" />
+        <img src="https://img.shields.io/badge/Visibility-Private-64748B?cacheSeconds=86400" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3 align="center">🧠 <a href="https://github.com/vishal723694/long-horizon-agent-stress-bench">long-horizon-agent-stress-bench</a></h3>
+      <h3 align="center">🧠 <code>long-horizon-agent-stress-bench</code></h3>
       <p align="center"><b>Cognitive Failure Taxonomy & Degradation Suite</b></p>
       <ul>
         <li><b>15–30+ Step Tasks:</b> Stress-testing frontier agent reasoning over deep tool-calling trajectories.</li>
@@ -133,10 +158,11 @@ I specialize in **frontier AI evaluation, deterministic grading harnesses, and a
       <p align="center">
         <img src="https://img.shields.io/badge/Horizon-15--30%2B_Steps-red?cacheSeconds=86400" />
         <img src="https://img.shields.io/badge/Taxonomy-6_Classes-purple?cacheSeconds=86400" />
+        <img src="https://img.shields.io/badge/Visibility-Private-64748B?cacheSeconds=86400" />
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">🧮 <a href="https://github.com/vishal723694/rlvr-math-verifiers">rlvr-math-verifiers</a></h3>
+      <h3 align="center">🧮 <code>rlvr-math-verifiers</code></h3>
       <p align="center"><b>RLVR Deterministic Reward Environments</b></p>
       <ul>
         <li><b>Verifiable Rewards:</b> High-throughput mathematical reward signals ($r \in \{0.0, 1.0\}$) for PPO & GRPO.</li>
@@ -146,12 +172,13 @@ I specialize in **frontier AI evaluation, deterministic grading harnesses, and a
       <p align="center">
         <img src="https://img.shields.io/badge/RLVR-Binary_Rewards-brightgreen?cacheSeconds=86400" />
         <img src="https://img.shields.io/badge/MATH--500-Integrated-blue?cacheSeconds=86400" />
+        <img src="https://img.shields.io/badge/Visibility-Private-64748B?cacheSeconds=86400" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3 align="center">🌍 <a href="https://github.com/vishal723694/gaia-agent-eval-harness">gaia-agent-eval-harness</a></h3>
+      <h3 align="center">🌍 <code>gaia-agent-eval-harness</code></h3>
       <p align="center"><b>GAIA Multi-Modal Agent Benchmark Suite</b></p>
       <ul>
         <li><b>Levels 1–3:</b> Evaluates multi-modal synthesis (text, tables, PDFs) and web navigation.</li>
@@ -161,10 +188,11 @@ I specialize in **frontier AI evaluation, deterministic grading harnesses, and a
       <p align="center">
         <img src="https://img.shields.io/badge/Benchmark-GAIA%20Multi--Modal-purple?cacheSeconds=86400" />
         <img src="https://img.shields.io/badge/Levels-1%20to%203-blue?cacheSeconds=86400" />
+        <img src="https://img.shields.io/badge/Visibility-Private-64748B?cacheSeconds=86400" />
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">🔬 <a href="https://github.com/vishal723694/cot-reasoning-auditor">cot-reasoning-auditor</a></h3>
+      <h3 align="center">🔬 <code>cot-reasoning-auditor</code></h3>
       <p align="center"><b>Chain-of-Thought Logical Coherence Auditor</b></p>
       <ul>
         <li><b>Reasoning Trace Auditing:</b> Detects Premise Hallucination, Circular Reasoning, and Premature Conclusions.</li>
@@ -174,12 +202,13 @@ I specialize in **frontier AI evaluation, deterministic grading harnesses, and a
       <p align="center">
         <img src="https://img.shields.io/badge/Focus-CoT%20Auditing-orange?cacheSeconds=86400" />
         <img src="https://img.shields.io/badge/Fallacies-Detected-brightgreen?cacheSeconds=86400" />
+        <img src="https://img.shields.io/badge/Visibility-Private-64748B?cacheSeconds=86400" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3 align="center">🛡️ <a href="https://github.com/vishal723694/model-redteam-atlas">model-redteam-atlas</a></h3>
+      <h3 align="center">🛡️ <code>model-redteam-atlas</code></h3>
       <p align="center"><b>Adversarial Red-Teaming & Safety Suite</b></p>
       <ul>
         <li><b>250+ Vectors:</b> Testing Indirect Prompt Injections, System Prompt Leaks, Canary Token extraction, and Sycophancy.</li>
@@ -189,6 +218,7 @@ I specialize in **frontier AI evaluation, deterministic grading harnesses, and a
       <p align="center">
         <img src="https://img.shields.io/badge/Vectors-250%2B_Adversarial-red?cacheSeconds=86400" />
         <img src="https://img.shields.io/badge/Safety-Evaluated-teal?cacheSeconds=86400" />
+        <img src="https://img.shields.io/badge/Visibility-Private-64748B?cacheSeconds=86400" />
       </p>
     </td>
     <td width="50%">
