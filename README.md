@@ -15,15 +15,7 @@ The questions I focus on:
 
 How I work through them:
 
-```mermaid
-flowchart LR
-    A[Real workflow] --> B[Task and Docker environment]
-    B --> C[Reference solution and verifier]
-    C --> D[Run frontier models]
-    D --> E[Read trajectories]
-    E -->|Unclear task or grader error| B
-    E -->|Real capability gap| F[Finding]
-```
+<img src="assets/research-loop.svg" alt="Research loop: turn a real workflow into a task and environment, write the solution and verifier, run frontier models, then read their trajectories. Unclear tasks go back for a fix. Real capability gaps become findings." width="100%">
 
 ## What I build
 
