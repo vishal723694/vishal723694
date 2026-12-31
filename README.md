@@ -6,12 +6,22 @@ I build the tasks, environments and graders that show whether AI models can do r
 
 [LinkedIn](https://www.linkedin.com/in/vishal-katiyar-349974238/) | [katiyarvishal090@gmail.com](mailto:katiyarvishal090@gmail.com)
 
-## What I work on
+## Research
+
+I study how well frontier AI agents handle long-horizon technical work. The questions I focus on:
+
+- **Capability:** where do agents break down when a task needs many dependent steps?
+- **Grading:** how can a verifier accept every valid solution and still reject shortcuts and reward hacking?
+- **Difficulty:** what makes a task hard for a model while keeping it realistic?
+- **Reliability:** do results hold up across repeated runs?
+
+To answer them, I run models on each task and read their trajectories to separate real capability gaps from unclear instructions or grader errors.
+
+## What I build
 
 - **Long-horizon tasks:** multi-step coding, ML and Linux terminal work for AI agents, in reproducible Docker environments
 - **Automated grading:** Python and pytest verifiers that accept any valid solution and reject shortcuts
 - **Post-training data:** SFT examples, RLHF preference comparisons, rubrics and reference solutions
-- **Failure analysis:** reading agent runs to separate real capability gaps from faulty tasks
 
 ## Projects
 
@@ -29,6 +39,6 @@ I build the tasks, environments and graders that show whether AI models can do r
 
 ## Now
 
-- Building long-horizon agentic benchmarks
+- Researching and building long-horizon agentic benchmarks
 - Studying for an MCA at Chandigarh University
 - Open to AI evaluation work
