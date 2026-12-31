@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" role="img" aria-label="terminal-bench-eval: Can an agent repair a broken Linux system? Each task breaks a real environment, then checks whether the agent fixed it.">
+<rect width="1200" height="230" rx="14" fill="#0f1720"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="48" y="62" font-size="24" font-weight="600" fill="#8fd6c4">terminal-bench-eval</text>
+<text x="48" y="112" font-size="36" font-weight="700" fill="#f3f5f7">Can an agent repair a broken Linux system?</text>
+<text x="48" y="150" font-size="22" fill="#aab6c2">Each task breaks a real environment, then checks whether the agent fixed it.</text>
+<g font-size="21" fill="#f3f5f7"><text x="48" y="198"><tspan font-weight="700" fill="#8fd6c4">8</tspan> debugging tasks</text><text x="418" y="198"><tspan font-weight="700" fill="#8fd6c4">8 of 8</tspan> reference solutions pass</text><text x="788" y="198"><tspan font-weight="700" fill="#8fd6c4">Covers</tspan> Git, networks, SQLite</text></g>
+</g></svg>
