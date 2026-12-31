@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-label="Research loop: real workflow, task and environment, solution and verifier, run frontier models, read trajectories. Unclear tasks go back for a fix. Real capability gaps become findings.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8fd6c4"/></marker></defs>
+<rect width="1200" height="330" rx="14" fill="#0f1720"/>
+<g fill="#182631" stroke="#3b6470" stroke-width="2">
+<rect x="25" y="35" width="202" height="96" rx="10"/>
+<rect x="262" y="35" width="202" height="96" rx="10"/>
+<rect x="499" y="35" width="202" height="96" rx="10"/>
+<rect x="736" y="35" width="202" height="96" rx="10"/>
+<rect x="973" y="35" width="202" height="96" rx="10"/>
+</g><rect x="963" y="225" width="212" height="70" rx="10" fill="#8fd6c4"/>
+<g stroke="#8fd6c4" stroke-width="2.5" fill="none" marker-end="url(#a)">
+<path d="M227 83H260"/>
+<path d="M464 83H497"/>
+<path d="M701 83H734"/>
+<path d="M938 83H971"/>
+<path d="M1125 131V223"/><path d="M1010 131V178H363V133"/></g>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle"><g font-size="24" font-weight="600" fill="#f3f5f7">
+<text x="126" y="77">Real</text><text x="126" y="107">workflow</text>
+<text x="363" y="77">Task and</text><text x="363" y="107">environment</text>
+<text x="600" y="77">Solution and</text><text x="600" y="107">verifier</text>
+<text x="837" y="77">Run frontier</text><text x="837" y="107">models</text>
+<text x="1074" y="77">Read</text><text x="1074" y="107">trajectories</text>
+</g><text x="686" y="212" font-size="21" fill="#aab6c2">Unclear task or grader error: fix and run again</text><text x="1069" y="268" font-size="24" font-weight="700" fill="#0f1720">Real gap found</text></g></svg>
