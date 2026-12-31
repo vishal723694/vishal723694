@@ -4,6 +4,14 @@
 
 [LinkedIn](https://www.linkedin.com/in/vishal-katiyar-349974238/) | [katiyarvishal090@gmail.com](mailto:katiyarvishal090@gmail.com) | Open to AI evaluation work
 
+## Featured work
+
+<a href="https://github.com/vishal723694/terminal-bench-eval"><img src="assets/card-terminal-bench-eval.svg" alt="terminal-bench-eval: can an agent repair a broken Linux system? 8 debugging tasks, 8 of 8 reference solutions pass, covering Git, networks and SQLite." width="100%"></a>
+
+<a href="https://github.com/vishal723694/agentic-tool-use-eval"><img src="assets/card-agentic-tool-use-eval.svg" alt="agentic-tool-use-eval: does the agent call the right tool, the right way? Catches 4 error types, checks the order of dependent calls, and works with custom tools." width="100%"></a>
+
+<a href="https://github.com/vishal723694/TruthLens-AI-Powered-Fake-News-Detection-System"><img src="assets/card-truthlens.svg" alt="TruthLens: is this news article real, and why? TF-IDF and RoBERTa models, 45 automated tests, an API and a web interface." width="100%"></a>
+
 ## Research: long-horizon reliability of AI agents
 
 Short tests show what a model knows. Long tasks show whether it can plan, recover from its own mistakes and finish the job.
@@ -24,26 +32,6 @@ The standard I work to: a good benchmark task is realistic, solvable, and imposs
 - **Long-horizon tasks** in coding, ML and Linux systems work, packaged in reproducible Docker environments
 - **Outcome-based graders** in Python and pytest that accept any valid approach and reject shortcuts
 - **Post-training data** for frontier models: SFT examples, RLHF preference comparisons, rubrics and expert solutions
-
-## Projects
-
-### [terminal-bench-eval](https://github.com/vishal723694/terminal-bench-eval)
-
-**Can an agent repair a broken Linux system?** Eight debugging tasks, from a corrupted Git HEAD to a locked SQLite database. Each one breaks the environment on purpose, checks the repair deterministically and ships with a reference solution.
-
-`Python` `Docker`
-
-### [agentic-tool-use-eval](https://github.com/vishal723694/agentic-tool-use-eval)
-
-**Does the agent call the right tool with the right arguments?** Validates every call against its schema, flags parameters the model invented, and tests planning across several tools.
-
-`Python` `JSON Schema`
-
-### [TruthLens](https://github.com/vishal723694/TruthLens-AI-Powered-Fake-News-Detection-System)
-
-**Is this article real, and why does the model think so?** Classifies news with TF-IDF and BERT models, then highlights the words behind each prediction. Comes with an API, a web interface and tests.
-
-`Python` `FastAPI` `Streamlit` `scikit-learn` `BERT`
 
 ## Experience
 
